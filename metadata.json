@@ -1,0 +1,6 @@
+{
+  "name": "Koraa",
+  "description": "Global social networking, short video, private messaging, livestreaming, online gaming, communities, and multi-currency creator platform starting from Nigeria.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
